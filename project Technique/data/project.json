@@ -1,0 +1,30 @@
+
+[
+    {
+        "id_project": 1,
+        "titre": "Mon premier site web",
+        "description": "Une page de présentation en HTML et CSS, pour apprendre la structure d'une page et la mise en forme.",
+        "date": "11/12/2026",
+        "couleur": "bleu",
+        "featured": true,
+        "id_categorie": 1
+    },
+    {
+        "id_project": 2,
+        "titre": "Page de recettes",
+        "description": "Une page de présentation en HTML et CSS, pour apprendre la structure d'une page et la mise en forme.",
+        "date": "11/12/2026",
+        "couleur": "bleu",
+        "featured": true,
+        "id_categorie": 2
+    },
+    {
+        "id_project": 3,
+        "titre":"Mini blog en PHP",
+        "description": "Un blog simple qui affiche des articles stockés dans une base de données MySQL.",
+        "date": "11/12/2026",
+        "couleur": "bleu",
+        "featured": true,
+        "id_categorie": 3
+    }
+]

@@ -7,7 +7,7 @@
  */
 
 function get_derniers_articles(){
-    $fichier=__DIR__.'/data/articles.json';
+   $fichier = __DIR__.'/../structurer-collection-format-json/articles.json';
     if(!file_exists($fichier)){
         return [];
     }
@@ -15,8 +15,8 @@ function get_derniers_articles(){
     $contente_json=json_decode($file_contente,true);
     return is_array($contente_json)?$contente_json:[];
 }
-function get_categories(){
-    $fichier=__DIR__.'/data/articles.json';
+function  get_categories() {
+ $fichier = __DIR__.'/../structurer-collection-format-json/categories.json';
     if(!file_exists($fichier)){
         return [];
     }
